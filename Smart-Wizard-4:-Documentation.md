@@ -1,5 +1,5 @@
 
-### Please see latest [documentation](http://techlaboratory.net/smartwizard/documentation) and [demos](http://techlaboratory.net/smartwizard/demo) of [Smart Wizard 4.x](http://techlaboratory.net/smartwizard)
+#### Please see latest and updated documentation [here](http://techlaboratory.net/smartwizard/documentation). Go [here](http://techlaboratory.net/smartwizard/demo) for demos and examples 
 
 # Requirements
 
